@@ -1,0 +1,46 @@
+{
+
+  "name": "flix-hx",
+
+  "version": "1.0.0",
+
+  "description": "TEAM HX",
+
+  "type": "module",
+
+  "main": "index.js",
+
+  "scripts": {
+
+    "preinstall": "npm config set allow-git all",
+
+    "start": "node index.js"
+
+  },
+
+  "dependencies": {
+
+    "@grammyjs/runner": "^2.0.3",
+
+    "@hapi/boom": "^10.0.1",
+
+    "@whiskeysockets/baileys": "github:m36467507-dotcom/NxBaileys",
+
+    "canvas": "latest",
+
+    "chalk": "^5.3.0",
+
+    "dotenv": "^16.4.5",
+
+    "grammy": "^1.30.0",
+
+    "jimp": "1.6.1",
+
+    "pino": "^9.4.0",
+
+    "whatsapp-rust-bridge": "^0.5.4"
+
+  }
+
+}
+
